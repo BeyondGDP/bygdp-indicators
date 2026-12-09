@@ -4,39 +4,56 @@ permalink: /en/further_information/
 layout: page
 ---
 
-Publikationen
-United Nations (2026): Counting What Counts: A Compass of Progress for People and Planet. Report of the High-Level Expert Group on Beyond GDP.
-Vereinte Nationen (2026): Zählen, was zählt: Ein Kompass für den Fortschritt von Mensch und Umwelt. Bericht der hochrangigen Expertengruppe der Vereinten Nationen zu Fortschrittsmaßen jenseits des Bruttoinlandsprodukts (BIP). (nur auf Englisch verfügbar)
-Zum Bericht (PDF)
-https://www.un.org/sites/un2.un.org/files/high-level_expert_group_on_beyond_gdp_final_report.pdf
+<div class="flex-container">
+  <div class="leftColumn" >
+    <div class=collapsibleElements>
+      <button class="collapsible">Publications</button>
+      <div class="content">
+        <h4>United Nations (2026)</h4>
+        <a href="https://www.un.org/sites/un2.un.org/files/high-level_expert_group_on_beyond_gdp_final_report.pdf" target="_blank">Counting What Counts</a>:
+        A Compass of Progress for People and Planet. Report of the High-Level Expert Group on Beyond GDP
+        <br><br>
+        <h4>United Nations System Chief Executives Board for Coordination (2022)</h4>
+        <a href="https://www.un.org/sites/un2.un.org/files/valuing_what_counts_-_un_system-wide_contribution_on_beyond_gdp_advance_unedited.pdf" target="_blank">Valuing What Counts</a>:
+        United Nations System-wide Contribution on Progress Beyond Gross Domestic Product (GDP)
+        <br><br>
+        <h4>United Nations (2021)</h4>
+        <a href="https://www.un.org/en/content/common-agenda-report/assets/pdf/Common_Agenda_Report_English.pdf" target="_blank">Our Common Agenda</a>:
+        Report of the Secretary-General
+        <br><br>
+        <h4>Stiglitz, J. E., Sen, A. & Fitoussi, J.-P. (2009)</h4>
+        <a href="https://ec.europa.eu/eurostat/documents/8131721/8131772/Stiglitz-Sen-Fitoussi-Commission-report.pdf" target="_blank">Report by the Commission on the Measurement of Economic Performance and Social Progress</a>
+        <br><br>
+      </div>
+      <button class="collapsible">Links</button>
+      <div class="content">
+        <h4>United Nations (2024)</h4>
+        <a href="https://www.un.org/en/summit-of-the-future/pact-for-the-future" target="_blank">Pact for the Future</a>
+        <br><br>
+        <h4>United Nations (2021)</h4>
+        <a href="https://www.un.org/en/common-agenda" target="_blank">Our Common Agenda</a>
+        <br><br>
+        <h4>United Nations</h4>
+        <a href="https://sdgs.un.org/2030agenda" target="_blank">2030 Agenda</a> 
+        <br><br>
+      </div>
+    </div>
+  </div>
+</div>
 
-United Nations System Chief Executives Board for Coordination (2022): Valuing What Counts: United Nations System-wide Contribution on Progress Beyond Gross Domestic Product (GDP). New York.
-Koordinierungsgremium der Verwaltungsleitungen des Systems der Vereinten Nationen (2022): Wertschätzen, was zählt: Ein systemweiter Beitrag der Vereinten Nationen zur Messung von Fortschritt über das Bruttoinlandsprodukt (BIP) hinaus. New York. (nur auf Englisch verfügbar)
-Zum Bericht (PDF)
-https://www.un.org/sites/un2.un.org/files/valuing_what_counts_-_un_system-wide_contribution_on_beyond_gdp_advance_unedited.pdf
+<script>
+  var coll = document.getElementsByClassName("collapsible");
+  var i;
 
-United Nations (2021): Our Common Agenda – Report of the Secretary-General. New York: United Nations.
-Vereinte Nationen (2021): Unsere gemeinsame Agenda – Bericht des Generalsekretärs der Vereinten Nationen. New York: Vereinte Nationen. (nur auf Englisch verfügbar)
-Zum Bericht (PDF)
-https://www.un.org/en/content/common-agenda-report/assets/pdf/Common_Agenda_Report_English.pdf
-
-Stiglitz, J. E., Sen, A. & Fitoussi, J.-P. (2009): Report by the Commission on the Measurement of Economic Performance and Social Progress.
-Stiglitz, J. E., Sen, A. & Fitoussi, J.-P. (2009): Bericht der Kommission zur Messung der wirtschaftlichen Leistungsfähigkeit und des gesellschaftlichen Fortschritts. (nur auf Englisch verfügbar)
-Zum Bericht (PDF)
-https://ec.europa.eu/eurostat/documents/8131721/8131772/Stiglitz-Sen-Fitoussi-Commission-report.pdf
-
-Links
-United Nations (2024): Pact for the Future. New York: United Nations.
-Vereinte Nationen (2024): Pakt für die Zukunft. New York: Vereinte Nationen. (nur auf Englisch verfügbar)
-Zum Pact for the Future
-https://www.un.org/en/summit-of-the-future/pact-for-the-future
-
-United Nations (2021): Our Common Agenda.
-Vereinte Nationen (2021): Unsere gemeinsame Agenda. (nur auf Englisch verfügbar)
-Zur Our Common Agenda
-https://www.un.org/en/common-agenda
-
-Federal Government of Germany: The 17 Global Sustainable Development Goals. (nur auf Deutsch verfügbar)
-Bundesregierung: Die 17 globalen Nachhaltigkeitsziele.
-Zum Beitrag
-https://www.bundesregierung.de/breg-de/aktuelles/nachhaltigkeitsziele-erklaert-232174
+  for (i = 0; i < coll.length; i++) {
+    coll[i].addEventListener("click", function() {
+      this.classList.toggle("active");
+      var content = this.nextElementSibling;
+      if (content.style.maxHeight){
+        content.style.maxHeight = null;
+      } else {
+        content.style.maxHeight = (content.scrollHeight + 10) + "px";
+      }
+    });
+  }
+</script>
