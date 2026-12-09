@@ -4,10 +4,10 @@ opensdg.chartTypes.base = function(info) {
 
     var gridColor = getGridColor();
     var tickColor = getTickColor();
-
     var config = {
         type: null,
         data: {
+
             datasets: info.datasets,
             labels: info.labels,
         },
@@ -145,6 +145,7 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
+                        afterDataLimits: limitAxis(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
                     }
                 }
             }
