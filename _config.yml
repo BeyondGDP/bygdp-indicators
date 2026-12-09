@@ -141,7 +141,7 @@ menu:
   - translation_key: menu.1_about_beyond
     path: /about/
   - translation_key: menu.1_further_information
-    path: /about/
+    path: /further_information/
   - translation_key: menu.1_help
     dropdown:
     - path: /help/navigation/
