@@ -3719,7 +3719,32 @@ function initialiseSerieses(args) {
     }
 }
 
-  /**
+  // Erzeugt den Callback für eine y-Achse.
+//   minMax: Achse geht mindestens bis zu diesem Wert ("minimaler Max-Wert")
+//   maxMax: Achse geht höchstens bis zu diesem Wert ("maximaler Max-Wert")
+// Beide sind optional: null, undefined oder NaN bedeutet "keine Grenze".
+function limitAxis(minMax, maxMax, minMin, maxMin) {
+  var hasminMax = Number.isFinite(minMax);
+  var hasmaxMax = Number.isFinite(maxMax);
+  var hasminMin = Number.isFinite(minMin);
+  var hasmaxMin = Number.isFinite(maxMin);
+
+  return function (scale) {
+    var top = scale.max;
+    var down = scale.min;
+
+    if (hasminMax) top = Math.max(top, minMax);   // nie unter minMax
+    if (hasmaxMax) top = Math.min(top, maxMax);   // nie über maxMax
+    if (hasminMin) down = Math.max(top, minMin);   // nie unter minMin
+    if (hasmaxMin) down = Math.min(top, maxMin);   // nie über maxMin
+
+    scale.max = top;
+    scale.min = down;
+  };
+}
+
+
+/**
  * @param {Object} config
  * @param {Object} info
  * @return null
@@ -4176,10 +4201,10 @@ opensdg.chartTypes.base = function(info) {
 
     var gridColor = getGridColor();
     var tickColor = getTickColor();
-
     var config = {
         type: null,
         data: {
+
             datasets: info.datasets,
             labels: info.labels,
         },
@@ -4317,6 +4342,7 @@ opensdg.chartTypes.base = function(info) {
                     y: {
                         min: info.graphLimits.minimum,
                         max: info.graphLimits.maximum,
+                        afterDataLimits: limitAxis(info.graphLimits.lowest_maximum, info.graphLimits.heighest_maximum, info.graphLimits.lowest_minimum, info.graphLimits.heighest_minimum),
                     }
                 }
             }
