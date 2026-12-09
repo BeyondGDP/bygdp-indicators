@@ -140,6 +140,8 @@ menu:
     #translation_key: menu.1_national_indicators
   - translation_key: menu.1_about_beyond
     path: /about/
+  - translation_key: menu.1_further_information
+    path: /about/
   - translation_key: menu.1_help
     dropdown:
     - path: /help/navigation/
