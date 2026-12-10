@@ -52,6 +52,8 @@ create_pages: true
 frontpage_goals_grid:
     title: frontpage.heading
     description: frontpage.instructions
+theme:
+    description: frontpage.instructions_theme
 
 frontpage_introduction_banner:
     title: frontpage.title
