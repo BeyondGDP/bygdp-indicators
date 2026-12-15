@@ -259,9 +259,10 @@ h1.column-header.theme-banner {
   display: flex;
   color: var(--text-other);
   font-weight: 700;
-  font-size: 1.1rem;
+  font-size: 1.4rem;
   letter-spacing: 0.03em;
   justify-content: center;
+  text-align: center;        /* neu: umbrochene Zeilen ebenfalls zentrieren */
   padding: 14px 30px;
   border-radius: var(--radius-pill);
   margin-bottom: 18px;
