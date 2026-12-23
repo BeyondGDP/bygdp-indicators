@@ -74,9 +74,9 @@ analytics:
 
 ###################################################################################################
 email_contacts:
-  questions: sdg-indicators@destatis.de
-  suggestions: sdg-indicators@destatis.de
-  functional: sdg-indicators@destatis.de
+  questions: Beyond-GDP@destatis.de
+  suggestions: Beyond-GDP@destatis.de
+  functional: Beyond-GDP@destatis.de
 ###################################################################################################
 
 # Build settings
@@ -173,7 +173,7 @@ header:
     include: header-default.html
 
 footer_menu:
-  - path: 'mailto:sdg-indicators@destatis.de'
+  - path: 'mailto:Beyond-GDP@destatis.de'
     translation_key: menu.contact_us
   - path: /imprint/
     translation_key: menu.imprint
